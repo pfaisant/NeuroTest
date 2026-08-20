@@ -13,6 +13,12 @@ npm run build
 npm run lint
 ```
 
+La production est servie par Cloudflare Workers Static Assets. Après un build validé :
+
+```sh
+npx wrangler deploy
+```
+
 Les réponses et la progression sont enregistrées uniquement dans le stockage local du navigateur sous la clé `neuro-repere-draft-v1`. Aucun nom, compte ou envoi serveur n’est utilisé dans cette version.
 
 ## Références de cadrage
